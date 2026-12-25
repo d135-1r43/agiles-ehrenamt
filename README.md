@@ -37,13 +37,8 @@ Dieser Befehl generiert statische Inhalte in das Verzeichnis `build`.
 
 ### Deployment
 
-Eine GitHub Action baut automatisch ein Docker Image mit dem Namen `ghcr.io/d135-1r43/agiles-ehrenamt:latest` auf Basis
-von NGINX. Um lokal zu bauen, kann folgende Abfolge von Befehlen verwendet werden:
-
-````shell
-npm run build
-docker compose build
-````
+Bei jedem Push auf `main` baut eine GitHub Action die Seite und veröffentlicht sie über GitHub Pages unter
+[agiles-ehrenamt.de](https://agiles-ehrenamt.de).
 
 ## Contributors
 
